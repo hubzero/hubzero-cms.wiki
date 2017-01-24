@@ -12,19 +12,19 @@ The HUBzero Foundation has established coding conventions and guidelines for dev
 All code extensions and alterations must adhere to the aforementioned coding conventions and guidelines for hubs hosted and maintained by HUBzero. Third-party extensions are allowable but must first be reviewed and accepted to ensure compatibility, functionality, and security concerns are addressed.
 
 ##Guidelines
--Be sure that the code follows the [development styles and conventions](https://hubzero.org/documentation/current/webdevs/codingconventions)
--Make sure it works.
--If it requires internationalization, documentation, or help to be written, be sure you've done that before submission.
--Variables, subroutines, and comments in the code should be made in English. While the talents of the worldwide community is greatly appreciated, we cannot support code that we cannot read.
+*Be sure that the code follows the [development styles and conventions](https://hubzero.org/documentation/current/webdevs/codingconventions)
+*Make sure it works.
+*If it requires internationalization, documentation, or help to be written, be sure you've done that before submission.
+*Variables, subroutines, and comments in the code should be made in English. While the talents of the worldwide community is greatly appreciated, we cannot support code that we cannot read.
 
 
 ###Subjective Requirements
 Below are some subjective requirements that should be taken into consideration.
--**Is this feature useful?** Consider whether this feature is useful to the current or future users. If there are relatively few people for who this is useful: what other reasons are there to include this? If this feature is useful only to some, can it be made in a way that it can be switched off or easily removed, so that it's out of the way of the average user.
--**Is this feature usable by the target audience?** Consider who is the target audience? Is it user-friendly for regular users, does a content manager in an average business environment have the skills to use it? Or is this directed to system administrators?
--**What are the maintenance costs of it?** Strongly consider the time and effort spent in maintaining it.
--**Does this fit in the direction HUBzero is going?** This may be something you want to discuss on the forum with other hub owners and users, but you can also submit inquiries to the HUBzero team.
--**Is there already a similar feature?** If so: could this similar feature be adapted to suit you needs? Or does your contribution have all the features of the existing feature? And if so, is there a way to upgrade?
+* **Is this feature useful?** Consider whether this feature is useful to the current or future users. If there are relatively few people for who this is useful: what other reasons are there to include this? If this feature is useful only to some, can it be made in a way that it can be switched off or easily removed, so that it's out of the way of the average user.
+* **Is this feature usable by the target audience?** Consider who is the target audience? Is it user-friendly for regular users, does a content manager in an average business environment have the skills to use it? Or is this directed to system administrators?
+* **What are the maintenance costs of it?** Strongly consider the time and effort spent in maintaining it.
+* **Does this fit in the direction HUBzero is going?** This may be something you want to discuss on the forum with other hub owners and users, but you can also submit inquiries to the HUBzero team.
+* **Is there already a similar feature?** If so: could this similar feature be adapted to suit you needs? Or does your contribution have all the features of the existing feature? And if so, is there a way to upgrade?
 
 #**Code Guidelines**
 Hubzero maintains a set of guidelines and rules for code contributions. These are aimed at creating a consistent, readable, security-minded, and maintainable codebase.
