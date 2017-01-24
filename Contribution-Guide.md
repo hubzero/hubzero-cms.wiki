@@ -12,10 +12,10 @@ The HUBzero Foundation has established coding conventions and guidelines for dev
 All code extensions and alterations must adhere to the aforementioned coding conventions and guidelines for hubs hosted and maintained by HUBzero. Third-party extensions are allowable but must first be reviewed and accepted to ensure compatibility, functionality, and security concerns are addressed.
 
 ##Guidelines
-*Be sure that the code follows the [development styles and conventions](https://hubzero.org/documentation/current/webdevs/codingconventions)
-*Make sure it works.
-*If it requires internationalization, documentation, or help to be written, be sure you've done that before submission.
-*Variables, subroutines, and comments in the code should be made in English. While the talents of the worldwide community is greatly appreciated, we cannot support code that we cannot read.
+* Be sure that the code follows the [development styles and conventions](https://hubzero.org/documentation/current/webdevs/codingconventions)
+* Make sure it works.
+* If it requires internationalization, documentation, or help to be written, be sure you've done that before submission.
+* Variables, subroutines, and comments in the code should be made in English. While the talents of the worldwide community is greatly appreciated, we cannot support code that we cannot read.
 
 
 ###Subjective Requirements
